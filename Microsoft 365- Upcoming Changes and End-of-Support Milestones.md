@@ -6,275 +6,31 @@ Join us in this blog as we explore the dynamic world of Microsoft 365. 🌟 We�
 
 **_Note:_** **_Interested in exploring past month’s features and deprecations?_** _Look no further! You can find a comprehensive history of all the changes in our_ [**_GitHub_**](https://github.com/admindroid-community/Microsoft365-Upcoming-Deprecations-and-Changes/blob/main/Microsoft%20365-%20Upcoming%20Changes%20and%20End-of-Support%20Milestones.md) _repository._
 
+With November wrapping up and December on the horizon, it’s time to revisit the standout November Ignite updates. Microsoft shipped six major updates that hint at the powerful capabilities coming next:
+
+*   [Improved Baseline Security Mode in Microsoft 365](https://blog.admindroid.com/baseline-security-mode-in-microsoft-365/) – Microsoft introduces 24 new security settings, expanded workload support, and a new Applications category in BSM, along with enhanced dashboards, reports, regulatory mapping, and Multi-Geo views.
+*   [Microsoft Entra Replaces the MemberOf Rule Operator with MemberOf Next](https://blog.admindroid.com/microsoft-introduces-memberof-next-for-dynamic-membership-rules/) – MemberOf Next replaces the retired MemberOf operator with improved scalability and twice-daily membership updates, while Transitive Reports To extends dynamic membership across the entire reporting hierarchy. Both features are in Public Preview.
+*   [Microsoft Teams Channels Get Backup and Restore Support](https://blog.admindroid.com/restore-teams-channel-with-microsoft-365-backup/) – Microsoft 365 Backup is expanding to Teams channels, enabling organizations to recover channel data and associated SharePoint content.
+*   [Multi-Tenant Management in Microsoft 365 Admin Center](https://blog.admindroid.com/multi-tenant-management-in-microsoft-365-admin-center/) – Admins can now manage multiple tenants directly from the Microsoft 365 admin center. The experience enables them to switch between tenants, govern AI agents, manage configurations, and analyze AI costs from a centralized location.
+*   [Tenant-Level Version Trimming Is SPO](https://techcommunity.microsoft.com/blog/spblog/microsoft-365-copilot-and-ai-agent-readiness-and-resiliency-with-sharepoint-cont/4573034) – Microsoft is introducing Tenant-Level Version Trimming in SharePoint Online, now available in Public Preview. This feature allows admins to trim file versions across all eligible sites within their tenant at once.
+
+Now, let’s shift gears and dive into what’s coming next!
+
 ## Microsoft 365 Upcoming Changes and Deprecations List:
 
 Here is a list of changes categorized by month and year:
 
-*   November 2026 (Retirements: 6, New Features: 9, Enhancements: 8, Existing Functionality Changes: 5, Action Needed: 3, Live: 3)
-*   December 2026 (Retirements: 4, New Features: 5, Enhancements: 2, Existing Functionality Changes: 1, Action Needed: 2)
-*   Q1 2027 (Attention Needed: 18)
-*   Q2 2027 (Attention Needed: 5)
+*   December 2026 (Retirements: 10, New Features: 9, Enhancements: 6, Existing Functionality Changes: 4, Action Needed: 4)
+*   Jan 2027 (Retirements: 10, New Features: 5, Enhancements: 1, Existing Functionality Changes: 1, Action Needed: 2)
+*   Feb 2027 (Attention Needed: 7)
+*   Mar 2027 (Attention Needed: 9)
+*   Q2 2027 (Attention Needed: 10)
 *   Q3 2027 (Attention Needed: 1)
-*   Q4 2027 (Attention Needed: 2)
-
-## November 2026
-
-Retirements: 6 | New Features: 9 | Enhancements: 8| Existing Functionality Changes: 5 | Action Needed: 3 | Live Now: 3
-
-### Retirements
-
-### Nov 2026 - Targeted Release Enrollment Changes are Disabled
-
-Microsoft 365 will retire Targeted Release in January 2027 and replace it with three release options: Frontier, Standard release, and Deferred release. Starting in November 2026, admins will no longer be able to modify existing Targeted Release assignments.
-
-**Solution:**
-
-Admins should review their current Targeted Release assignments and move users to the appropriate release option before November 2026. Frontier, Standard release, and Deferred release preferences can be managed through the new unified experience in the Microsoft 365 admin center.
-
-**_Ref_:** [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1490899](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1490899)
-
-### Nov 2026 - Retirement of Four Microsoft Graph Endpoints
-
-Microsoft is planning to retire four Microsoft Graph endpoints in November: _/drive/recent, /drive/sharedWithMe, /insights/used, and /insights/shared_.
-
-**Ref:**
-
-*   /drive/recent - [https://learn.microsoft.com/en-us/graph/api/drive-recent?view=graph-rest-1.0&tabs=http](https://learn.microsoft.com/en-us/graph/api/drive-recent?view=graph-rest-1.0&tabs=http)
-*   /drive/sharedWithMe - [https://learn.microsoft.com/en-us/graph/api/drive-sharedwithme?view=graph-rest-1.0&tabs=http](https://learn.microsoft.com/en-us/graph/api/drive-sharedwithme?view=graph-rest-1.0&tabs=http)
-*   /insights/used - [https://learn.microsoft.com/en-us/graph/api/insights-list-used?view=graph-rest-1.0&tabs=http](https://learn.microsoft.com/en-us/graph/api/insights-list-used?view=graph-rest-1.0&tabs=http)
-*   /insights/shared - [https://learn.microsoft.com/en-us/graph/api/insights-list-shared?view=graph-rest-1.0&tabs=http](https://learn.microsoft.com/en-us/graph/api/insights-list-shared?view=graph-rest-1.0&tabs=http)
-
-**Note:** Microsoft has not provided any alternative endpoints or workaround options for these retirements.
-
-### November 2, 2026 – Outlook for Windows Report Retirement in the Exchange Admin Center
-
-Microsoft is retiring the Outlook for Windows report in the Exchange admin center. Administrators will no longer be able to access the report through the existing Exchange admin center experience after the retirement.
-
-**_Ref:_** [https://admin.cloud.microsoft/?source=applauncher&ref=MessageCenter/:/messages/MC1230889](https://admin.cloud.microsoft/?source=applauncher&ref=MessageCenter/:/messages/MC1230889)
-
-### Late-Nov 2026 - Retirement of Selected Search Analytics Capabilities in M365 Admin Center
-
-Microsoft is retiring selected search reporting capabilities across Bing, Teams, Outlook, Windows Search, and Microsoft365.com. Admins will no longer have access to search trends, user activity, query details, or answer insights for these services. Search functionality will remain unchanged for users, and SharePoint and Connector Analytics will continue to be available.
-
-**Solution**: Admins should identify whether their teams rely on these reports to analyze search performance or track usage. Export or save any important historical data and update dependent reporting workflows before the analytics capabilities are retired.
-
-**_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1528009](https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1528009)
-
-### Nov 27, 2026 - SharePoint Server Access through the Mobile Apps will be Retired
-
-Microsoft is retiring access to SharePoint Server through the standalone SharePoint mobile apps for iOS and Android. After the retirement, these apps will support SharePoint Online only.
-
-**_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1528013](https://admin.cloud.microsoft/?ref=MessageCenter%2F:%2Fmessages%2FMC1528013&utm_source=chatgpt.com)
-
-### End of Nov 2026 – Complete Retirement of SharePoint One-Time Passcode for External Sharing
-
-Microsoft will fully retire SharePoint One-Time Passcode (OTP) authentication for external sharing by the end of November 2026. External sharing authentication in OneDrive and SharePoint will move to Microsoft Entra B2B. As a result, external users who previously accessed shared content using OTP will be denied access unless a corresponding guest account exists.
-
-**Solution**: Create a guest account in Entra B2B, or ask an internal user to share the content again. This will automatically provision the guest account and restore access.
-
-**_Ref_**: [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1243549](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1243549)
-
-### New Features
-
-### Late-Nov 2026 - Granular Conditional Access Policies for Teams Meetings
-
-Microsoft plans to let admins apply Conditional Access policies to selected sensitive Teams meetings. This will help ensure that only legitimate users and participants who meet the required organizational security standards can join these meetings.
-
-**_Ref_**: [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1532256](https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1532256)
-
-### Nov 2026 - Governance Review Dashboard for SharePoint Site Owners
-
-Microsoft will introduce a Governance Review dashboard for SharePoint in private preview. Site owners can use it to review pending governance activities, including site inactivity reviews, attestation reviews, and ownership reviews.
-
-The dashboard will also display required actions, due dates, and site enforcement status, allowing site owners to review and take action directly from one place.
-
-**_Ref:_** [https://www.microsoft.com/en-us/microsoft-365/roadmap?filters=&searchterms=560541](https://www.microsoft.com/en-us/microsoft-365/roadmap?filters&searchterms=560541&utm_source=chatgpt.com)
-
-### Nov 2026 – Pay-as-You-Go Consumption-Based Billing for Extra OneDrive Storage
-
-Microsoft is introducing a pay-as-you-go billing model for OneDrive storage based on consumption. When storage usage exceeds the allocated quota, additional capacity is automatically made available and billed based on actual consumption.
-
-The model enables organizations to scale storage flexibly and pay only for the additional capacity consumed, reducing the need to purchase fixed storage add-ons.
-
-**_Ref:_** [https://www.microsoft.com/en-in/microsoft-365/roadmap?id=562352](https://www.microsoft.com/en-in/microsoft-365/roadmap?id=562352)
-
-### Nov 2026 – Microsoft Teams Introduces Separate Attendance Report Policy for Events
-
-Microsoft Teams is introducing a dedicated attendance and engagement report policy for Teams events, such as webinars and town halls, separating their controls from Teams meetings. This allows administrators to grant event organizers access to event attendance and engagement reports while separately controlling access to Teams meeting reports.
-
-**_Ref:_** [https://www.microsoft.com/en-in/microsoft-365/roadmap?id=567466](https://www.microsoft.com/en-in/microsoft-365/roadmap?id=567466)
-
-### Nov 2026 - Share Local Word, Excel, and PowerPoint Files in New Outlook for Windows
-
-New Outlook for Windows will make it easier to attach files stored locally on a user’s device. Users will be able to select local Word, Excel, and PowerPoint files directly when composing an email and send them as attachments. The capability will be enabled by default.
-
-**_Ref_**: [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1245222](https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1245222)
-
-### Nov 2026 - Personal Message Reminders for Teams Chats and Channels
-
-Teams now lets users set and manage reminders directly on chat and channel messages. Users can create, update, complete, and delete reminders, track them in a dedicated Reminders view, and receive notifications when they are due. Reminders are private to each user and include the original message context, making it easier to revisit and act on important messages.
-
-**_Ref_**: [https://www.microsoft.com/en-us/microsoft-365/roadmap?id=565869](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=565869)
-
-### Early-Nov 2026 – Change the Organizer of Meetings in Microsoft Outlook
-
-Microsoft is introducing the “[Change organizer” option for eligible Outlook meetings](https://blog.admindroid.com/change-meeting-organizer-outlook/) and recurring meeting series. Users will be able to request that another person in their organization take over as the organizer.
-
-The selected person must accept the request before the ownership changes. This helps keep meetings running smoothly during role changes, employee leave, and offboarding. The feature is expected to roll out by early-Nov 2026.
-
-**_Ref_**: [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1472028](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1472028)
-
-### Early-Nov 2026 - New Chat Sections for Muted and Meeting Chats in MS Teams
-
-Microsoft Teams is adding two system chat sections: Muted chats and Meeting chats. These sections will help users organize their chat and channel lists by keeping muted conversations and meeting-related chats separate. Users can choose whether to show or hide these sections. The new Meeting chats section will also replace the existing Meeting chats filter at the top of the chat and channel list.
-
-**_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1269864](https://admin.cloud.microsoft/?ref=MessageCenter%2F:%2Fmessages%2FMC1269864&utm_source=chatgpt.com)
-
-### Mid-Nov 2026 - Sensitivity Labels for Microsoft Entra Security Groups
-
-Microsoft currently supports label-based protection for Microsoft 365 groups and SharePoint sites. This support is now being extended to Microsoft Entra security groups. Group owners will be able to apply sensitivity labels during group creation or afterward through the Microsoft Entra admin center, Azure portal, PowerShell, or Microsoft Graph. Once applied, a sensitivity label cannot currently be changed or removed.
-
-The applied label will automatically enforce the configured membership and guest access policies.
-
-**_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1508238](https://admin.cloud.microsoft/?ref=MessageCenter%2F:%2Fmessages%2FMC1508238&utm_source=chatgpt.com)
-
-### Enhancements
-
-### Nov 2026 - Two Presenters Can Share Screens Simultaneously in Microsoft Teams Meetings
-
-Microsoft Teams is expanding meeting screen-sharing capabilities to support two presenters at the same time. Instead of limiting meetings to a single shared screen or window, two presenters will be able to share their content simultaneously, allowing participants to view both streams during the meeting.
-
-**_Ref_**: [https://www.microsoft.com/en-us/microsoft-365/roadmap?id=80239](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=80239)
-
-### Early-Nov 2026 - Customize File Extensions Blocked by Weaponizable File Protection in Teams
-
-Currently, admins can only enable or disable [Weaponizable File Protection in Teams](https://blog.admindroid.com/teams-messaging-safety-protections-enabled-by-default/#Weaponizable%20file%20type%20protection), while Microsoft determines the file extensions that are blocked by default. With this update, admins will be able to customize the blocked file extensions to match their organization's security requirements. They can also restore Microsoft's recommended default list at any time to resume receiving automatic updates.
-
-**_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1509801](https://admin.cloud.microsoft/?ref=MessageCenter%2F:%2Fmessages%2FMC1509801&utm_source=chatgpt.com)
-
-### Early-Nov 2026 – Microsoft Teams Brings More Granular Controls for Channel Notifications
-
-Microsoft Teams is introducing more granular channel notification options, including presets such as All new messages, Mentions and replies, and Mute. Within each option, users can further customize notifications for thread follows, tag mentions, channel mentions, and Teams mentions.
-
-The feature is enabled by default for all users, providing greater control over how channel activity is surfaced.
-
-**_Ref:_** [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1388719](https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1388719)
-
-### Early-Nov 2026 - Update to Default Blocked File Types in OwaMailboxPolicy
-
-Microsoft is adding the .msix and .msixbundle file formats to the restricted attachment list in Outlook on the web and the new Outlook for Windows. These formats will be blocked by both default and custom OWA Mailbox policies across the tenant, adding another layer of protection against potentially malicious email attachments.
-
-**_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1488841](https://admin.cloud.microsoft/?ref=MessageCenter%2F:%2Fmessages%2FMC1488841&utm_source=chatgpt.com)
-
-### Early-Nov 2026 - Video Sharing from OneDrive in Teams Events
-
-Microsoft Teams is making it easier for event organizers and producers to share videos from OneDrive during Teams events. With the _Manage what attendees see_ feature, they can bring videos on stage and control playback directly, without sharing their screen or adding videos to a PowerPoint presentation. This provides attendees with a smoother, higher-quality viewing experience.
-
-**_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1506734](https://admin.cloud.microsoft/?ref=MessageCenter%2F:%2Fmessages%2FMC1506734&utm_source=chatgpt.com)
-
-### Early-Nov 2026 – Microsoft Entra Makes Windows Hello for Business and macOS Platform SSO Standalone MFA Factors
-
-Microsoft Entra will recognize Windows Hello for Business (WHfB) and macOS Platform Single Sign-On (PSSO) as standalone multifactor authentication factors in supported authentication scenarios. Users will be able to satisfy supported MFA requirements without registering an additional passkey.
-
-The credentials will also appear in My Security Info as auto-registered passkeys, helping organizations expand the use of phishing-resistant authentication methods.
-
-**_Ref_**: [https://admin.cloud.microsoft/?source=applauncher&ref=MessageCenter/:/messages/MC1450134](https://admin.cloud.microsoft/?source=applauncher&ref=MessageCenter/:/messages/MC1450134)
-
-### Mid-Nov 2026 – Choose Detection Sources for Microsoft Defender XDR Alert Tuning Rules
-
-Microsoft Defender XDR is adding detection-source controls to alert tuning rules. Admins will be able to specify which detection sources a rule should cover, giving them more control over which alerts are affected by each tuning configuration.
-
-**_Ref:_** [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1481318](https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1481318)
-
-### Mid- Nov 2026– Microsoft Expands Archive Mailbox Capacity Beyond 1.5 TB
-
-Auto-expanding archive mailboxes are currently limited to 1.5 TB. Microsoft has removed this limit, allowing [archive mailboxes to grow upto 3 TB](https://blog.admindroid.com/microsoft-365-auto-expanding-mailbox-archive-limit-increase/?utm_source=chatgpt.com) automatically and providing more room to support long-term retention requirements.
-
-**_Ref_**: [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1521615](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1521615)
-
-### Existing Functionality Changes
-
-### Early-Nov 2026 - Information Protection: Auto-labeling Support for legacy Microsoft Office File Formats
-
-Microsoft Purview is extending auto-labeling to legacy Word (.doc), Excel (.xls), and PowerPoint (.ppt) files stored in SharePoint and OneDrive. Starting in November 2026, organizations will be able to automatically detect and apply sensitivity labels to these file formats in both simulation and enforcement modes. New policies will include support for these formats by default. Existing policies will require a small configuration change and must be run again to include them.
-
-**_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1530948](https://admin.cloud.microsoft/?ref=MessageCenter%2F:%2Fmessages%2FMC1530948&utm_source=chatgpt.com)
-
-### Nov 4, 2026 - Microsoft Entra: Changes to AgentIdentity.CreateAsManager Permission for Agent Identities
-
-Starting November 4, 2026, Microsoft Entra will introduce stricter controls over how AI agents create their own identities. Agent blueprint principals will no longer receive the [AgentIdentity.CreateAsManager permission](https://blog.admindroid.com/microsoft-entra-allows-default-users-to-create-agent-identity-blueprints/) automatically. Admins must explicitly grant consent before agents can use this permission.
-
-Admins should grant the required Microsoft Graph permission to agents that use app-only authentication to create their own identities. Alternatively, they can move these agents to another supported authorization method to prevent disruptions.
-
-**_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1506728](https://admin.cloud.microsoft/?ref=MessageCenter%2F:%2Fmessages%2FMC1506728&utm_source=chatgpt.com)
-
-### Nov 9, 2026 – Microsoft Entra ID SSPR Requires Registered Authentication Methods
-
-Microsoft Entra ID Self-Service Password Reset (SSPR) will require users to verify their identity using authentication methods explicitly registered for authentication. Directory-stored contact information that has not been registered as an authentication method will no longer be accepted for SSPR verification.
-
-**_Ref:_** [https://admin.cloud.microsoft/?source=applauncher&ref=MessageCenter/:/messages/MC1325414](https://admin.cloud.microsoft/?source=applauncher&ref=MessageCenter/:/messages/MC1325414)
-
-### Mid-Nov 2026 - Entra Role Changes Impact App Governance Access
-
-Microsoft Defender for Cloud Apps is aligning App Governance permissions with the Unified RBAC model in Microsoft Defender XDR, starting in November 2026. Users assigned the Cloud App Security Administrator role will gain permission to manage App Governance policies.
-
-Meanwhile, the Compliance Administrator and Compliance Data Administrator roles will lose certain App Governance permissions. Custom roles configured through Defender XDR Unified RBAC will also receive access according to their assigned permissions.
-
-**_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1479503](https://admin.cloud.microsoft/?ref=MessageCenter%2F:%2Fmessages%2FMC1479503&utm_source=chatgpt.com)
-
-### Late-Nov 2026 – Microsoft Purview Reduces DLP Policy Sync Time from 2 Hours to 30 Minutes
-
-Microsoft Purview is reducing the expected synchronization time for Data Loss Prevention (DLP) policy changes from approximately 2 hours to 30 minutes. This enhancement allows administrators to see newly created or modified DLP policies take effect more quickly across supported workloads.
-
-**_Ref:_** [https://admin.cloud.microsoft/?source=applauncher&ref=MessageCenter/:/messages/MC1317834](https://admin.cloud.microsoft/?source=applauncher&ref=MessageCenter/:/messages/MC1317834)
-
-### Action Required
-
-### Early-Nov 2026 - Review Who can Create Agents in Microsoft Entra
-
-Starting November 3, Microsoft will allow users to create agent blueprints by default. Users assigned built-in or custom Microsoft Entra roles will be able to create new agent blueprints. Admins can restrict this capability by turning off the Users can create agent blueprints setting in the Microsoft Entra admin center.
-
-**_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1506733](https://admin.cloud.microsoft/?ref=MessageCenter%2F:%2Fmessages%2FMC1506733&utm_source=chatgpt.com)
-
-### Nov 3, 2026 – Microsoft Entra ID Retires MemberOf Rule Operator
-
-Microsoft Entra ID will [retire the MemberOf rule operator](https://blog.admindroid.com/retirement-of-microsoft-entra-id-memberof-rule-operator/) for dynamic groups and dynamic administrative units.
-
-**Solution:** Organizations using this operator in dynamic membership rules will need to update those rules to supported alternatives before the retirement date.
-
-**_Ref:_** [https://techcommunity.microsoft.com/discussions/microsoft-365/entra-id-drops-the-memberof-rule-operator-for-dynamic-groups-and-dynamic-admin-u/4544978](https://techcommunity.microsoft.com/discussions/microsoft-365/entra-id-drops-the-memberof-rule-operator-for-dynamic-groups-and-dynamic-admin-u/4544978)
-
-### Nov 15, 2026 - Review Property Changes for Exchange Online Scenarios
-
-Selected properties in the Get-Mailbox -Migration and New-Mailbox -Migration cmdlets are scheduled for retirement.
-
-**Solution**: If your scripts, applications, or automation use these Exchange Online migration scenarios, review the affected properties and identify whether any existing workflows depend on them.
-
-**_Ref_**: [https://learn.microsoft.com/en-us/exchange/get-new-mailbox-migration](https://learn.microsoft.com/en-us/exchange/get-new-mailbox-migration?utm_source=chatgpt.com)
-
-### Live Now
-
-### Microsoft 365 Introduces a New File and Folder Sharing Experience
-
-Microsoft 365 has introduced a new file and folder sharing experience built around a single [hero link](https://blog.admindroid.com/hero-link-in-sharepoint-and-onedrive/) for each file or folder. When access requirements change, users can update the existing sharing link instead of creating and distributing a new one.
-
-By default, the hero link provides access only to people explicitly added to the file or folder. Admins can configure the default audience at the SharePoint site collection or OneDrive level.
-
-**_Ref_**: [https://admin.cloud.microsoft/?source=applauncher&ref=MessageCenter/:/messages/MC1454378](https://admin.cloud.microsoft/?source=applauncher&ref=MessageCenter%2F:%2Fmessages%2FMC1454378&utm_source=chatgpt.com)
-
-### Temporarily Pause All Notifications in Microsoft Teams
-
-Microsoft Teams introduced an option that lets users [pause all notifications](https://blog.admindroid.com/pause-notifications-temporarily-microsoft-teams/) for a selected period, helping them minimize interruptions and stay focused. The feature will be available across desktop, web, and mobile.
-
-**_Ref_**: [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1465768](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1465768)
-
-### New Conditional Access Policy Plans in Microsoft Entra
-
-Microsoft Entra ID introduces [Conditional Access Policy Plans](https://blog.admindroid.com/conditional-access-policy-plans-in-microsoft-entra-id/) in public preview, allowing admins to manage multiple access requirements under shared targeting settings. This reduces repetitive configurations while supporting different security controls for users, devices, and agents. Existing Conditional Access policies continue to work as before.
-
-**_Ref_**: [https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-policy-plans](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-policy-plans)
+*   Q4 2027 (Attention Needed: 3)
 
 ## December 2026
+
+Retirements: 10 | New Features: 9 | Enhancements: 6| Existing Functionality Changes: 4 | Action Needed: 4
 
 ## Retirements  
 Early-Dec 2026 - Retirement of Data Risk Graph in Insider Risk Management
@@ -285,6 +41,22 @@ After its retirement, admins can use Activity Explorer, Content Explorer, and Us
 
 **_Ref:_** [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1481317](https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1481317)
 
+### Early-Dec 2026 – Retirement of Legacy Compatibility Settings in Microsoft Word
+
+Microsoft is gradually phasing out certain compatibility options in the Word desktop application for documents saved in Compatibility Mode. The rollout will begin on Windows in early December 2026, followed by Mac in early January 2027. Affected documents may experience layout changes, including text reflow, spacing adjustments, changes in page count, or images and shapes moving to different pages.
+
+**Solution:** Export important documents as PDF before the change to preserve their current appearance.
+
+**_Ref_**: [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1551147](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1551147)
+
+### Early-Dec 2026 – Retirement of Off-Network Invitations in Teams Free
+
+Currently, users can invite external participants through email or chat links to create free Teams accounts and join conversations. Microsoft is retiring this invitation experience. Existing Teams Free users can continue collaborating, but users will no longer be able to invite external participants through email or chat links.
+
+**Solution:** Recipients without a Teams account can create a Teams Free account independently or join an existing team as guests.
+
+**_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1546409](https://admin.cloud.microsoft/?ref=MessageCenter%2F%3A%2Fmessages%2FMC1546409&utm_source=chatgpt.com)
+
 ### Dec 2026 – Credential Parameter Retirement in Exchange Online PowerShell
 
 Exchange Online PowerShell is deprecating the _\-Credential_ parameter as it relies on the legacy ROPC authentication flow that does not support MFA or Conditional Access. This change applies to both the _Connect-ExchangeOnline_ and _Connect-IppsSession_ cmdlets.
@@ -293,11 +65,39 @@ Exchange Online PowerShell is deprecating the _\-Credential_ parameter as it rel
 
 **_Ref:_** [https://techcommunity.microsoft.com/blog/exchange/deprecation-of-the–credential-parameter-in-exchange-online-powershell/4494584](https://techcommunity.microsoft.com/blog/exchange/deprecation-of-the%E2%80%93credential-parameter-in-exchange-online-powershell/4494584)
 
-### End of Dec 2026 – Retirement of Power BI Q&A
+### Dec 4, 2026 – Retirement of Project Usage Report in Microsoft 365 Admin Center
 
-Microsoft is retiring the Power BI Q&A experience by the end of December 2026. Existing Q&A visuals and experiences will stop working, and Q&A Setup tools will also be retired. Organizations should transition Q&A experiences to Copilot in Power BI and use Prep Data for AI as an alternative to Q&A Setup tools.
+The Project usage report in the Microsoft 365 admin center provides insights into active users across the Project desktop client, Project Online, and Project for the web. As Microsoft retires Project Online and Project for the web, this report will also be retired on December 4, 2026.
 
-**_Ref:_** [https://admin.cloud.microsoft/?source=applauncher&ref=MessageCenter/:/messages/MC1218421](https://admin.cloud.microsoft/?source=applauncher&ref=MessageCenter/:/messages/MC1218421)
+**Note:** This change applies only to the Project usage report. The Project desktop client will remain supported under its published lifecycle, and its features, support, and project files will not be affected.
+
+**Solution:** Export any Project usage data you want to retain.
+
+**_Ref_**: [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1539001](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1539001)
+
+### Dec 7, 2026 – Retirement of the Legacy Live Event Creation Option in Viva Engage
+
+Microsoft is retiring the legacy live event creation option in Viva Engage. Starting December 7, 2026, users will no longer be able to create events using the legacy option. However, existing event types, including Broadcast events (Teams town hall), Meeting events (Teams webinar), and Async events, will remain available.
+
+**Solution:** Encourage organizers to use the updated Viva Engage events experience for creating new and upcoming events.
+
+**_Ref_**: [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1552394](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1552394)
+
+### Dec 7, 2026 – Retirement of Select DSPM Partner Integrations in Microsoft Purview
+
+Effective December 7, 2026, Microsoft will retire the public preview experience for select non-Microsoft data sources in Microsoft Purview Data Security Posture Management (DSPM) through partner integrations.
+
+The affected integrations include Varonis for Salesforce data, BigID for Databricks, Cyera for Snowflake, and OneTrust for Google Cloud Platform (GCP).
+
+**_Ref_**: [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1545691](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1545691)
+
+### Mid-Dec 2026 – End of Support for Microsoft Teams on iOS 17 and iPadOS 17
+
+Microsoft Teams will end support for future builds on iOS 17 and iPadOS 17 starting mid-December 2026. Existing versions on these devices will continue to work but will no longer receive support.
+
+**Solution:** Encourage users to upgrade to iOS 18 or later on iPhones and iPadOS 18 or later on iPads. Also, review MDM and app deployment policies to ensure affected devices are allowed to upgrade.
+
+**_Ref:_** [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1556088](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1556088)
 
 ### Dec 16, 2026 - Microsoft 365 Companion Apps Will Reach End of Life
 
@@ -309,7 +109,47 @@ Microsoft has already stopped providing updates and fixes, including security up
 
 **_Ref_**: [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1474111](https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1474111)
 
+### End of Dec 2026 – Retirement of Power BI Q&A
+
+Microsoft is retiring the Power BI Q&A experience by the end of December 2026. Existing Q&A visuals and experiences will stop working, and Q&A Setup tools will also be retired. Organizations should transition Q&A experiences to Copilot in Power BI and use Prep Data for AI as an alternative to Q&A Setup tools.
+
+**_Ref:_** [https://admin.cloud.microsoft/?source=applauncher&ref=MessageCenter/:/messages/MC1218421](https://admin.cloud.microsoft/?source=applauncher&ref=MessageCenter/:/messages/MC1218421)
+
 ### New Features
+
+### Early-Dec 2026 – Hard Delete SharePoint and OneDrive Files in Microsoft Purview
+
+Microsoft Purview Data Lifecycle Management is introducing a hard delete option in Priority Cleanup policies. This update adds a “Delete data permanently” action for supported SharePoint and OneDrive file, allowing organizations to permanently remove files even when retention policies or holds are in place. Once deleted, these files will no longer be discovered through Microsoft 365 services.
+
+This capability will also extend to files governed by retention policies and retention labels. General availability begins in early-Dec 2026.
+
+**_Ref_**: [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1261587](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1261587)
+
+### Early-Dec 2026 – Change the Organizer of Meetings in Microsoft Outlook For GCC High
+
+Microsoft is introducing the “[Change organizer” option for eligible Outlook meetings](https://blog.admindroid.com/change-meeting-organizer-outlook/) and recurring meeting series. Users will be able to request that another person in their organization take over as the organizer.
+
+The selected person must accept the request before the ownership changes. This helps keep meetings running smoothly during role changes, employee leave, and offboarding. The feature is expected to roll out by early-Nov 2026 for GCC high environment.
+
+**_Ref_**: [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1472028](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1472028)
+
+### Dec 2026 - Retention-Aware Version Cleanup for OneDrive and SharePoint
+
+SharePoint and compliance admins can now enable version cleanup for OneDrive and SharePoint files, even when retention policies are active. This helps reduce storage usage by removing older file versions while keeping content protected by legal holds and records requirements intact.
+
+**_Ref_**: [https://www.microsoft.com/en-in/microsoft-365/roadmap?id=575284](https://www.microsoft.com/en-in/microsoft-365/roadmap?id=575284)
+
+### Dec 2026 – Microsoft Purview Adaptive Scopes to Support Inactive and Soft-Deleted Users
+
+Microsoft Purview introduces lifecycle status evaluation controls for adaptive scopes. By default, newly created adaptive scopes will evaluate only active recipients and site owners. However, administrators will now have the option to include inactive and soft-deleted users when determining adaptive scope membership. It provides greater flexibility in managing retention and compliance policies.
+
+**_Ref_**: [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1450128](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1450128)
+
+### Dec 2026 – Microsoft Teams Introduces Separate Attendance Report Policy for Events
+
+Microsoft Teams is introducing a dedicated attendance and engagement report policy for Teams events, such as webinars and town halls, separating their controls from Teams meetings. This allows administrators to grant event organizers access to event attendance and engagement reports while separately controlling access to Teams meeting reports.
+
+**_Ref:_** [https://www.microsoft.com/en-in/microsoft-365/roadmap?id=567466](https://www.microsoft.com/en-in/microsoft-365/roadmap?id=567466)
 
 ### Dec 2026 - Microsoft Purview DLP Introduces Granular Access to Device Management
 
@@ -317,17 +157,11 @@ Microsoft Purview DLP is adding a new View-Only Device Management role to give u
 
 **_Ref_**: [https://www.microsoft.com/en-us/microsoft-365/roadmap?filters=&searchterms=577187](https://www.microsoft.com/en-us/microsoft-365/roadmap?filters=&searchterms=577187)
 
-### Early-Dec 2026 - Facilitator Proactively Detects and Resolves Knowledge Gaps in Teams Meetings
+### Mid-Dec 2026 – New Policy to Control Recording and Transcription in Microsoft Teams
 
-Microsoft Teams is introducing an AI-powered Facilitator capability that detects unanswered questions and knowledge gaps during meetings. It uses web search to find relevant information and shares answers directly in the meeting chat, helping participants stay focused without interrupting discussions. The feature requires a Microsoft 365 Copilot (Premium) license and must be manually enabled.
+Microsoft Teams is introducing a new meeting policy that allows administrators to control who can start recordings and transcriptions. The “Who can record and transcribe” policy will offer two configuration options: “Organizers and co-organizers", or “Organizers, co-organizers, and presenters. Additionally, administrators can control whether meeting organizers are allowed to modify this setting. The feature is expected to roll out to Targeted Release by mid-December 2026.
 
-**_Ref_**: [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1409304](https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1409304)
-
-### Early-Dec 2026 – Archive SharePoint Files Under Retention Policies in Microsoft Purview
-
-Admins can now configure retention policies in Data Lifecycle Management to automatically [move inactive OneDrive and SPO files to M365 Archive.](https://blog.admindroid.com/archive-sharepoint-and-onedrive-files-using-microsoft-purview-retention-policies/) Archived content is excluded from Copilot indexing. This feature is turned off by default and helps admins manage storage costs effectively.
-
-**_Ref:_** [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1472601](https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1472601)
+**_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1560924](https://admin.cloud.microsoft/?ref=MessageCenter%2F%3A%2Fmessages%2FMC1560924&utm_source=chatgpt.com)
 
 ### Mid-Dec 2026 - Impersonation Protection in Microsoft Teams
 
@@ -335,15 +169,35 @@ Microsoft Teams is introducing Impersonation Protection to help users spot poten
 
 **_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1530613](https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1530613)
 
-### Late-Dec 2026 – Purview Integrates Adaptive Protection with Data Lifecycle Management
+### End of Dec 2026 – Personal Message Reminders for Teams Chats and Channels
 
-Microsoft Purview is making its Adaptive Protection integration with Data Lifecycle Management (DLM) generally available in late Dec 2026. The integration automatically retains content deleted by elevated-risk users for 120 days across SharePoint, OneDrive, and Exchange, helping protect against potential data sabotage.
+Microsoft Teams is introducing personal message reminders, allowing users to create and manage reminders directly from chat and channel messages. Users will be able to create, update, complete, and delete reminders, as well as track them through a dedicated Reminders view and receive notifications when they are due. These reminders will remain private to individual users and retain the context of the original message.
 
-Admins can enable the integration from the Microsoft Purview compliance portal, while Microsoft automatically creates and manages the required retention label and policy.
+Also, the feature will be enabled by default and will respect existing Teams notification settings.
 
-**_Ref:_** [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC791110](https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC791110)
+**_Ref_**: [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1470887](https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1470887)
 
 ### Enhancements
+
+### Early-Dec 2026 – Permission Changes for Select App Governance Entra Roles
+
+Microsoft Defender for Cloud Apps is aligning App Governance permissions with the Unified RBAC model in Microsoft Defender XDR. Users assigned to the Cloud App Security Administrator role will gain permission to manage App Governance policies. Also, the Compliance Administrator and Compliance Data Administrator roles will no longer be able to manage App Governance settings.
+
+Custom roles configured through Defender XDR Unified RBAC will receive access based on their assigned permissions.
+
+**_Ref_**: [https://admin.cloud.microsoft/?utm\_source=chatgpt.com&ref=MessageCenter/:/messages/MC1479503](https://admin.cloud.microsoft/?utm_source=chatgpt.com&ref=MessageCenter/:/messages/MC1479503)
+
+### Early-Dec 2026 – More Control Over Weaponizable File Protection in Teams
+
+Currently, admins can only enable or disable Weaponizable File Protection in Teams, while Microsoft manages the default blocked file extensions. With this update, admins will be able to customize blocked file extensions based on their organization's security requirements. They can also restore Microsoft's recommended default list to receive automatic updates.
+
+**_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1509801](https://admin.cloud.microsoft/?ref=MessageCenter%2F%3A%2Fmessages%2FMC1509801&utm_source=chatgpt.com)
+
+### Early-Dec 2026 – Update to Default Blocked File Types in OwaMailboxPolicy
+
+Microsoft is adding the .msix and .msixbundle file formats to the restricted attachment list in Outlook on the web and the new Outlook for Windows. These formats will be blocked by both default and custom OWA Mailbox policies across the tenant, providing additional protection against potentially malicious email attachments.
+
+**_Ref:_** [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1488841](https://admin.cloud.microsoft/?ref=MessageCenter%2F%3A%2Fmessages%2FMC1488841&utm_source=chatgpt.com)
 
 ### December 2026 – Custom Retention for Message Trace Logs in Exchange Online
 
@@ -351,13 +205,37 @@ Starting in December 2026, organizations will be able to select how long Message
 
 **_Ref:_** [https://www.microsoft.com/en-in/microsoft-365/roadmap?id=542929](https://www.microsoft.com/en-in/microsoft-365/roadmap?id=542929)
 
-### Late Dec 2026 – Microsoft Purview Extends DLP and Auto-Labeling to Non-Microsoft Connected Apps
+### Mid-Dec 2026 – Enhancements to Registration Capacity for Town Halls in Microsoft Teams
 
-Microsoft Purview plans to expand DLP and Information Protection Auto-labeling to supported non-Microsoft connected apps, including Google Workspace, Box, Dropbox, and Salesforce. These capabilities rely on Microsoft Defender for Cloud Apps connectors to integrate supported non-Microsoft applications with Microsoft Purview.
+Microsoft Teams is increasing registration limits for town halls and webinars based on attendee capacity, supporting up to 20,000 registrations per event. Teams Enterprise users can allow up to 3,000 registrations, while users with Attendee Capacity Packs can support up to 20,000. No admin policy changes are required, but the appropriate license and event policy must be in place.
 
-**_Ref:_** [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1449180](https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1449180)
+**_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1557760](https://admin.cloud.microsoft/?ref=MessageCenter%2F%3A%2Fmessages%2FMC1557760&utm_source=chatgpt.com)
+
+### Mid-Dec 2026 – Auto-Labelling Support for Legacy Microsoft Office File Formats
+
+Microsoft is adding support for legacy Microsoft Office file formats in auto-labelling. Admins can use auto-labelling to automatically evaluate and assign labels to legacy Word (.doc), Excel (.xls), and PowerPoint (.ppt) files stored in SharePoint and OneDrive. Existing policies will need minor updates to process these file formats. General availability is expected by mid-December 2026.
+
+**_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1530948](https://admin.cloud.microsoft/?ref=MessageCenter%2F%3A%2Fmessages%2FMC1530948&utm_source=chatgpt.com)
 
 ### Existing Functionality Changes
+
+### Early Dec 2026 – Automatic Recording and Transcription Options Align with Admin Policies in Teams
+
+Microsoft Teams is updating the Record and transcribe automatically setting in Meeting options to display only the recording and transcription choices permitted by the organizer's assigned meeting policies. This will help avoid confusion and ensure organizers select only allowed options. Teams is also introducing a new “Record only” option, which automatically starts recording without enabling transcription.
+
+**_Ref:_** [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1508234](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1508234)
+
+### Early-Dec 2026 – Updated Recipient Inclusion Logic for Defender Threat Protection Policies
+
+Microsoft Defender for Office 365 is changing how recipient conditions are evaluated in threat protection policies. Starting December 2026, policies with multiple recipient types (users, groups, or domains) will use “Match any (OR)” instead of “Match all (AND)” logic. New policies will adopt this logic by default, while existing policies will switch only when modified. As this change may expand policy coverage, admins should review recipient scopes before updating existing policies.
+
+**_Ref:_** [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1546447](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1546447)
+
+### Dec 2026 – Changes to Site Logo URL Metadata in SharePoint Search Results
+
+Microsoft is updating how SharePoint maintains site logo URLs in search metadata. From December 2026, changes to a site's logo will no longer automatically update the SiteLogoUrl property on individual files and items. As a result, applications using this property in search results may display outdated logos. Organizations should retrieve the latest logo directly from the associated SharePoint site instead.
+
+**_Ref_**: [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1556092](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1556092)
 
 ### Mid-Dec 2026 - Endpoint DLP Introduces a Curated File Extension List
 
@@ -368,6 +246,14 @@ Existing policies will continue to work as configured, but admins may need to re
 **_Ref:_** [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1384415](https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1384415)
 
 ### Action Needed
+
+### December 1, 2026 – Update to Permissions for Exchange Online Admin API
+
+Microsoft is updating the permission model for Exchange Online Admin API v2.0, replacing Exchange.ManageV2 and Exchange.ManageAsAppV2 with Exchange.AdminAPI.Manage and Exchange.AdminAPI.ManageAsApp, respectively. The existing permissions will be deprecated on December 1, 2026.
+
+**Solution:** Organizations using these permissions must update their application configurations, obtain admin consent, verify Exchange RBAC roles, and test access before the existing permissions are deprecated.
+
+**_Ref:_** [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1540345](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1540345)
 
 ### End of Dec 2026 – Disable SMTP Auth for Basic Authentication
 
@@ -380,6 +266,14 @@ SMTP AUTH Basic Authentication will be disabled by default for existing tenants 
 
 **_Ref_**: [https://techcommunity.microsoft.com/blog/exchange/updated-exchange-online-smtp-auth-basic-authentication-deprecation-timeline/4489835](https://techcommunity.microsoft.com/blog/exchange/updated-exchange-online-smtp-auth-basic-authentication-deprecation-timeline/4489835)
 
+### December 14, 2026 – Exclusion of node\_modules Folders from OneDrive Sync
+
+The node\_modules folders contain thousands of files used in JavaScript and Node.js projects. To improve sync performance, Microsoft will exclude these folders by default from the OneDrive sync app for Windows and Mac. Admins will have a OneDrive policy option to disable this exclusion. Existing node\_modules folders that are already syncing will continue to sync.
+
+**Action Required:** If your organization needs node\_modules folders to continue syncing, configure the appropriate OneDrive sync policies before December 14, 2026.
+
+**_Ref_**: [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1558030](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1558030)
+
 ### Dec 31, 2026 – End of Support for Dynamics 365 Guides and Remote Assist
 
 Dynamics 365 Guides and Dynamics 365 Remote Assist will retire on December 31, 2026. After this date, the products will no longer receive security updates, bug fixes, or technical support.
@@ -388,7 +282,9 @@ Dynamics 365 Guides and Dynamics 365 Remote Assist will retire on December 31, 2
 
 **_Ref:_** [https://learn.microsoft.com/en-us/lifecycle/announcements/dynamics-365-guides-remote-assist-end-of-support](https://learn.microsoft.com/en-us/lifecycle/announcements/dynamics-365-guides-remote-assist-end-of-support)
 
-### Q1 2027 (Attention Needed: 18)
+## Jan 2027
+
+### Retirements
 
 ### Jan 2027 – Retirement of Basic Authentication for Client Submission in Exchange Online
 
@@ -409,14 +305,6 @@ Microsoft is ending the lifecycle of standalone SharePoint Online Plan 1 and Pla
 
 **_Ref:_** [https://learn.microsoft.com/en-us/partner-center/announcements/2026-january#retirement-of-standalone-sharepoint-online-and-onedrive-for-business-plans-plan-1-and-plan-2](https://learn.microsoft.com/en-us/partner-center/announcements/2026-january#retirement-of-standalone-sharepoint-online-and-onedrive-for-business-plans-plan-1-and-plan-2)
 
-### Early-Jan 2027 - Meeting Memory File Generation in Microsoft Teams
-
-Microsoft Teams is introducing AI-generated meeting memory files, previously known as archive files, to capture key insights from meetings. These files will help Microsoft 365 Copilot and Facilitator provide more accurate, context-aware responses without storing raw meeting content, supporting stronger privacy controls. By improving how AI grounds its responses in meeting knowledge, this capability aims to make enterprise AI more reliable while keeping organizational data secure and manageable.
-
-The files will be stored securely in tenant-owned SharePoint, enabled by default, and managed through admin controls and configurable retention settings. The targeted release is expected to begin in early-Jan 2027.
-
-**_Ref:_** [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1429018](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1429018)
-
 ### Jan 06, 2027 – Microsoft Purview Retires the Instances Policy Location for DLP
 
 Microsoft Purview will retire the Instances policy location for Data Loss Prevention (DLP) on January 6, 2027. Dedicated application locations are being introduced for supported non-Microsoft applications, replacing the existing instance locations.
@@ -425,17 +313,103 @@ Microsoft Purview will retire the Instances policy location for Data Loss Preven
 
 **_Ref:_** [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1429010](https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1429010)
 
-### Mid-Jan 2027 - Data Lifecycle Management: Retention based on “last accessed” for OneDrive and SharePoint files
-
-Microsoft will introduce a "When items were last accessed" option in Purview retention policies. This will allow admins to configure retention policies based on file access history in OneDrive and SharePoint, enabling the removal of outdated data and enhancing Microsoft 365 Copilot responses. This update will be rolled out to preview by mid-Jan 2027.
-
-**_Ref_:** [https://admin.microsoft.com/Adminportal/Home#/MessageCenter/:/messages/MC999442](https://admin.microsoft.com/Adminportal/Home#/MessageCenter/:/messages/MC999442)
-
 ### Mid-Jan 2027 - Teams Retention Policies Will No Longer Cover Copilot Interactions
 
 Microsoft is changing how legacy Teams retention policies handle Copilot data. From Mid-Jan 2027, these policies will retain only Teams content and will no longer apply to Microsoft 365 Copilot interactions. Organizations that need to retain Copilot data must configure separate retention settings for the Copilot workload.
 
 **_Ref:_** [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1481313](https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1481313)
+
+### Mid-Jan 2027 – Retirement of Standalone Copilot Experience in Power BI
+
+Microsoft is consolidating its AI capabilities in Power BI around the Microsoft 365 Copilot experience. As part of this change, the standalone Copilot experience will be discontinued across Power BI web, mobile, Teams, and workspace apps. Related access controls and configuration options will also be retired.
+
+**Solution:** Move to Microsoft 365 Copilot, which will be enabled by default in Power BI starting December 8, 2026.
+
+**_Ref:_** [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1546429](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1546429)
+
+### New Features
+
+### Jan 2027 – Two Presenters Can Share Screens Simultaneously in Microsoft Teams Meetings
+
+Microsoft Teams is expanding meeting screen-sharing capabilities to support two presenters at the same time. Instead of limiting meetings to a single shared screen or window, two presenters will be able to share their content simultaneously, allowing participants to view both streams during the meeting.
+
+**_Ref_**: [https://www.microsoft.com/en-us/microsoft-365/roadmap?id=80239](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=80239)
+
+### Early-Jan 2027 - Meeting Memory File Generation in Microsoft Teams
+
+Microsoft Teams is introducing AI-generated meeting memory files, previously known as archive files, to capture key insights from meetings. These files will help Microsoft 365 Copilot and Facilitator provide more accurate, context-aware responses without storing raw meeting content, supporting stronger privacy controls. By improving how AI grounds its responses in meeting knowledge, this capability aims to make enterprise AI more reliable while keeping organizational data secure and manageable.
+
+The files will be stored securely in tenant-owned SharePoint, enabled by default, and managed through admin controls and configurable retention settings. The targeted release is expected to begin in early-Jan 2027.
+
+**_Ref:_** [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1429018](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1429018)
+
+### Early-Jan 2027 – Pay-As-You-Go Billing for Extra SharePoint Storage
+
+Currently, organizations must purchase the Office 365 Extra File Storage add-on for additional SharePoint storage, which is billed in per-GB increments. It may result in paying for unused capacity. With this update, Microsoft is introducing pay-as-you-go billing based on actual storage consumption. This allows organizations to pay only for what they use, improving overall cost efficiency. General availability is expected by early January 2027.
+
+**_Ref_**: [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1330893](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1330893)
+
+### Jan 2027 – Granular Conditional Access Policies for Teams Meetings
+
+Microsoft is introducing support for applying Conditional Access policies to selected sensitive Teams meetings. This will help ensure that only legitimate users and participants who meet the organization's security requirements can join these meetings. General availability is expected by early January 2027.
+
+**_Ref_**: [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1532256](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1532256)
+
+### Jan 2027 – External Bot Detection Report in Admin Center
+
+Microsoft is introducing new reports that allow admins to track external bot detections and monitor their access to meetings and events hosted within their tenant.
+
+**_Ref_**: [https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582050](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582050)
+
+### Jan 2027 – Full-Workload Backup Policies for Microsoft 365 Backup
+
+Admins can create full-workload backup policies to automatically protect all Exchange mailboxes, OneDrive accounts, and SharePoint sites across their tenant. These policies will also automatically include any newly added users or sites in the backup. General availability is expected by January 2027.
+
+**_Ref:_** [https://admin.cloud.microsoft/?source=applauncher#/MessageCenter/:/messages/MC1387526](https://admin.cloud.microsoft/?source=applauncher#/MessageCenter/:/messages/MC1387526)
+
+### Jan 2027 - Microsoft 365 Information Barriers v2 Introduces Enhanced Capabilities
+
+Microsoft will upgrade Information Barriers (IB) from version 1 to version 2, introducing new capabilities like:
+
+*   Larger segment scale
+*   Multi-segment support
+*   Flexible people discoverability
+
+Existing IB v1 users can upgrade to IB v2 to access these enhanced features.
+
+**_Ref:_** [https://www.microsoft.com/en-us/microsoft-365/roadmap?filters=&searchterms=115482](https://www.microsoft.com/en-us/microsoft-365/roadmap?filters=&searchterms=115482)
+
+### Mid-Jan 2027 – Sensitivity Labels Support for Microsoft Entra Security Groups
+
+Microsoft is extending label-based protection to Microsoft Entra security groups, which is currently available for Microsoft 365 groups and SharePoint sites. Group owners will be able to apply sensitivity labels during group creation or afterward through the Microsoft Entra admin center, Azure portal, PowerShell, or Microsoft Graph. The applied label will automatically enforce the configured membership and guest access policies. Once applied, a sensitivity label cannot currently be changed or removed.
+
+**_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1508238](https://admin.cloud.microsoft/?ref=MessageCenter%2F%3A%2Fmessages%2FMC1508238&utm_source=chatgpt.com)
+
+### Mid-Jan 2027 – Archive SharePoint Files Under Retention Policies in Microsoft Purview
+
+Admins can configure retention policies in Data Lifecycle Management to automatically move inactive OneDrive and SharePoint files to Microsoft 365 Archive. Archived content will be excluded from Copilot indexing. This feature is disabled by default.
+
+**_Ref_**: [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1472601](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1472601)
+
+### Nov 2026 – Share Local Word, Excel, and PowerPoint Files in New Outlook for Windows
+
+New Outlook for Windows will make it easier to attach files stored locally on a user’s device. Users will be able to select local Word, Excel, and PowerPoint files directly when composing an email and send them as attachments. The capability will be enabled by default.
+
+**_Ref_**: [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1245222](https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1245222)
+
+### Mid-Jan 2027 - Data Lifecycle Management: Retention based on “last accessed” for OneDrive and SharePoint files
+
+Microsoft will introduce a "When items were last accessed" option in Purview retention policies. This will allow admins to configure retention policies based on file access history in OneDrive and SharePoint, enabling the removal of outdated data and enhancing Microsoft 365 Copilot responses. This update will be rolled out to preview by mid-Jan 2027.
+
+**_Ref:_** [https://admin.microsoft.com/Adminportal/Home#/MessageCenter/:/messages/MC999442](https://admin.microsoft.com/Adminportal/Home#/MessageCenter/:/messages/MC999442)
+
+### Late-Jan 2027 – Purview Integrates Adaptive Protection with Data Lifecycle Management
+
+Microsoft Purview is making its Adaptive Protection integration with Data Lifecycle Management (DLM) generally available. This integration automatically retains content deleted by elevated-risk users for 120 days across SharePoint, OneDrive, and Exchange, helping protect against potential data sabotage. Admins can enable integration through the Microsoft Purview compliance portal, while Microsoft automatically creates and manages the required retention label and policy. General availability is expected by late January 2027.
+
+**_Ref:_** [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC791110](https://admin.cloud.microsoft/?ref=MessageCenter%2F%3A%2Fmessages%2FMC791110&utm_source=chatgpt.com)
+
+### Enhancements
 
 ### Late-Jan 2027 – Microsoft Extends DLP to Restrict Processing of External Emails in Copilot
 
@@ -444,6 +418,16 @@ Microsoft is extending Data Loss Prevention (DLP) support for Microsoft 365 Copi
 The feature is available as an opt-in option. Once enabled, emails from trusted internal sources will continue to be used for Copilot responses, while content from external untrusted domains will be restricted.
 
 **_Ref:_** [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1301714](https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1301714)
+
+### Existing Functionality Changes
+
+### Mid-Jan 2027 – Updated Recording and Transcript Access Setting Behavior for Town Halls and Webinars
+
+Microsoft is updating the visibility of the “Who has access to the recording or transcript” option when scheduling Teams events, including town halls and webinars, through the Events app. Going forward, this option will appear only when the corresponding RecordingForTownhall or RecordingForWebinar setting is enabled in CsTeamsEventsPolicy, instead of relying on the AllowCloudRecording setting.
+
+**_Ref:_** [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1550542](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1550542)
+
+### Action Required
 
 ### Jan 31, 2027 – Retirement of MDE and XDR Advanced Hunting APIs
 
@@ -459,7 +443,33 @@ Microsoft will fully retire Restricted SharePoint Search (RSS), which limits how
 
 **Solution:** Organizations should migrate from Restricted SharePoint Search to Restricted Content Discovery (RCD) or adopt another appropriate control for managing content discoverability before the retirement date.
 
-**Ref:** [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1395311](https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1395311)
+**_Ref:_** [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1395311](https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1395311)
+
+## Feb 2027 (Attention Needed: 7 )
+
+### Early-Feb 2027 – Microsoft Entra ID Is Retiring SMS and Voice Authentication for SSPR
+
+Microsoft Entra ID is retiring its native SMS and voice authentication methods for Self-Service Password Reset (SSPR) in 2027. Organizations will have a 50-day transition period after the rollout reaches their tenant to move affected users to alternative recovery methods, such as Microsoft Authenticator or email OTP. Admins should identify users relying on SMS or voice authentication, review SSPR policies, and configure alternative methods to avoid password reset disruptions.
+
+**_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1536049](https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1536049)
+
+### Early-Feb 2027 - Facilitator Proactively Detects and Resolves Knowledge Gaps in Teams Meetings
+
+Microsoft Teams is introducing an AI-powered Facilitator capability that detects unanswered questions and knowledge gaps during meetings. It uses web search to find relevant information and shares answers directly in the meeting chat, helping participants stay focused without interrupting discussions. The feature requires a Microsoft 365 Copilot (Premium) license and must be manually enabled.
+
+**_Ref_**: [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1409304](https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1409304)
+
+### Feb 2027 – Expiration Policies for SharePoint and OneDrive Sharing Links
+
+Admins can configure expiration dates for ‘Anyone’ and ‘People in your organization’ links for files and folders in OneDrive and SharePoint. Admins can configure policies to control expiration requirements and limit how long sharing links remain active. Once access expires, the primary link will remain, while permissions granted directly to individuals will be preserved.
+
+**_Ref_**: [https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571399](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571399)
+
+### Feb 2027 – Classic Publishing Site Restrictions in SharePoint Online
+
+Microsoft is tightening restrictions on classic publishing and custom scripting in SharePoint Online starting March 1, 2027. All tenants will be blocked from creating classic publishing sites or activating publishing features. Tenants created after this date will face additional restrictions on creating or editing classic pages and adding custom scripts. Admins should update provisioning workflows, assess existing classic pages, and plan migration to modern SharePoint experiences. The rollout is expected to complete by October 2028.
+
+**_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1565964](https://admin.cloud.microsoft/?ref=MessageCenter%2F%3A%2Fmessages%2FMC1565964&utm_source=chatgpt.com)
 
 ### Feb 2027 - Retirement of Copilot Studio Experiences from the Microsoft Teams App
 
@@ -490,6 +500,8 @@ With this update, Endpoint DLP policies will apply to key file egress activities
 
 **_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1384420](https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1384420)
 
+## Mar 2027 (Attention Needed: 9 )
+
 ### Mar 01, 2027 – Automatic Migration to New Outlook for Windows
 
 Microsoft 365 Enterprise users will automatically switch to the new Outlook for Windows, gaining access to modern features like Copilot, theming, and time-saving options such as pinning and snoozing emails. A toggle will be available for users to revert to the classic Outlook. Admins can prevent this automatic migration via cloud policy.
@@ -518,6 +530,12 @@ From October 1, 2028, existing classic user-created pages will become read-only,
 
 **_Ref:_** [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1464926](https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1464926)
 
+### Mid-March 2027 – Automatically Add Tag Members to Channels with Teams Workflows
+
+Microsoft is introducing a new template, “Join member to channel when user is added to tag,” in Teams Workflows. This will allow admins to automatically add users to the respective channels when they are added to a team tag. This feature will support standard channels and shared channels that are accessible to all team members.
+
+**_Ref_**: [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1540351](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1540351)
+
 ### Mid-Mar 2027 – Retirement of Classic DSPM and DSPM for AI Experiences
 
 Microsoft is consolidating its Microsoft Purview Data Security Posture Management capabilities into a unified DSPM experience. As part of this change, the classic DSPM and DSPM for AI experiences will be retired.
@@ -525,6 +543,12 @@ Microsoft is consolidating its Microsoft Purview Data Security Posture Managemen
 The unified experience will provide a central place for organizations to discover, protect, and investigate data security risks across traditional data sources as well as AI applications and agents.
 
 **_Ref:_** [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1481315](https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1481315)
+
+### Mid-Mar 2027 – Microsoft Purview Extends DLP and Auto-Labeling to Non-Microsoft Connected Apps
+
+Microsoft Purview plans to expand DLP and Information Protection Auto-labeling to supported non-Microsoft connected apps, including Google Workspace, Box, Dropbox, and Salesforce. These capabilities rely on Microsoft Defender for Cloud Apps connectors to integrate supported non-Microsoft applications with Microsoft Purview.
+
+**_Ref:_** [https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1449180](https://admin.cloud.microsoft/#/MessageCenter/:/messages/MC1449180)
 
 ### Mar 26, 2027 - Upgrade to ExchangeOnlineManagement PowerShell Module Version 3.10.1 or Later
 
@@ -534,6 +558,12 @@ Microsoft is rolling out security improvements to the authentication process in 
 
 **_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1483974](https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1483974)
 
+### March 31, 2027 – Retirement of Microsoft Sentinel in the Azure Portal
+
+Microsoft Sentinel is now generally available in the Microsoft Defender portal. As part of this transition, Microsoft plans to retire the Sentinel experience in the Azure portal after March 31, 2027. Organizations should plan their migration to the Defender portal in advance and take full advantage of the unified security operations experience offered by Microsoft Defender.
+
+**_Ref:_** [https://learn.microsoft.com/en-us/azure/sentinel/overview?tabs=defender-portal#microsoft-sentinel-in-the-azure-portal-retirement-timeline](https://learn.microsoft.com/en-us/azure/sentinel/overview?tabs=defender-portal#microsoft-sentinel-in-the-azure-portal-retirement-timeline)
+
 ### Mar 31, 2027 – Microsoft Sentinel Retirement in Azure Portal
 
 Microsoft is migrating Microsoft Sentinel from the Azure portal to the Microsoft Defender portal. After March 31, 2027, Microsoft Sentinel will no longer be supported in the Azure portal, and must be accessed through the Microsoft Defender portal.
@@ -542,7 +572,19 @@ The Microsoft Defender portal will become the primary management experience for 
 
 **_Ref:_** [https://learn.microsoft.com/en-us/azure/sentinel/overview?tabs=defender-portal#microsoft-sentinel-in-the-azure-portal-retirement-timeline](https://learn.microsoft.com/en-us/azure/sentinel/overview?tabs=defender-portal#microsoft-sentinel-in-the-azure-portal-retirement-timeline)
 
-### Q2 2027 (Attention Needed: 5)
+### Q2 2027 (Attention Needed: 10)
+
+### April 2027 – Microsoft Purview: Bulk Deletion of Inactive OneDrive Accounts and Mailboxes for Departed Employees
+
+Microsoft Purview is introducing a Data Lifecycle Management capability that allows admins to bulk-delete inactive OneDrive accounts and mailboxes belonging to departed employees. This will help organizations manage leftover user data, simplify offboarding, and maintain regulatory compliance without manual intervention.
+
+**_Ref_**_:_ [https://www.microsoft.com/en-us/microsoft-365/roadmap?id=569721](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=569721)
+
+### Apr 2027 – Excel Power Query Retires the Microsoft Exchange Connector
+
+Microsoft is retiring the existing Microsoft Exchange connector in Excel Power Query in April 2027. It will be replaced by new Exchange Mail and Exchange Calendar connectors. Existing workbooks will not automatically migrate, so workbook owners using the current connector will need to reconnect their Exchange data using the new connectors. The new connectors require Microsoft 365 Apps or Office 2024.
+
+**_Ref:_** [https://admin.cloud.microsoft/?source=applauncher&ref=MessageCenter/:/messages/MC1461158](https://admin.cloud.microsoft/?source=applauncher&ref=MessageCenter/:/messages/MC1461158)
 
 ### Apr 1, 2027 – Exchange Online EWS Fully Retired
 
@@ -563,17 +605,31 @@ Action Required
 
 **_Ref:_** [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1492958](https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1492958)
 
-### Apr 2027 – Excel Power Query Retires the Microsoft Exchange Connector
+### April 7, 2027 – Upgrade to Microsoft Entra Connect Sync and Application-Based Authentication
 
-Microsoft is retiring the existing Microsoft Exchange connector in Excel Power Query in April 2027. It will be replaced by new Exchange Mail and Exchange Calendar connectors. Existing workbooks will not automatically migrate, so workbook owners using the current connector will need to reconnect their Exchange data using the new connectors. The new connectors require Microsoft 365 Apps or Office 2024.
+Microsoft is retiring legacy authentication for Microsoft Entra Connect Sync. Organizations must move to version 2.6.84.0 or later and switch to application-based authentication by April 7, 2027. Failure to complete these changes will interrupt directory synchronization services after the deadline.
 
-**_Ref:_** [https://admin.cloud.microsoft/?source=applauncher&ref=MessageCenter/:/messages/MC1461158](https://admin.cloud.microsoft/?source=applauncher&ref=MessageCenter/:/messages/MC1461158)
+**Action Required:** Upgrade Microsoft Entra Connect Sync and configure application-based authentication before April 7, 2027 to avoid synchronization interruptions.
+
+**_Ref_**: [https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/reference-connect-version-history](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/reference-connect-version-history)
 
 ### May 2027 – Microsoft Entra Conditional Access Custom Controls Fully Retire
 
 Microsoft Entra ID will fully retire Custom Controls in Conditional Access by May 2027, replacing them with External MFA for third-party MFA integrations. Custom Controls will stop being evaluated by the Conditional Access engine after the final retirement. Microsoft has already planned an earlier September 2026 milestone when administrators will no longer be able to create or modify Custom Controls.
 
 **_Ref:_** [https://admin.cloud.microsoft/?source=applauncher&ref=MessageCenter/:/messages/MC1422061](https://admin.cloud.microsoft/?source=applauncher&ref=MessageCenter/:/messages/MC1422061)
+
+### Late-May 2027 - Policy Alerts Improvements in Microsoft Purview Communication Compliance
+
+Microsoft Purview Communication Compliance will let admins customize how often policy alerts are triggered and who receives email notifications. It also adds privacy features such as hidden usernames, role-based access, and audit logs. This update will be generally available from late-May 2026.
+
+**_Ref_**: [https://admin.microsoft.com/Adminportal/Home#/MessageCenter/:/messages/MC920304](https://admin.microsoft.com/Adminportal/Home#/MessageCenter/:/messages/MC920304)
+
+### June 2027 – DLP to Restrict Processing of External Emails in Microsoft 365 Copilot and Copilot Chat
+
+Microsoft Purview is introducing a new DLP control that prevents Microsoft 365 Copilot and Copilot Chat from using emails from external or untrusted domains as reference data. When enabled, Copilot will continue using trusted internal Microsoft 365 data sources without affecting email delivery or user access. This setting will be disabled by default, with General Availability expected in June 2027.
+
+**_Ref_**: [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1301714](https://admin.cloud.microsoft/?utm_source=chatgpt.com#/MessageCenter/:/messages/MC1301714)
 
 ### June 2027 – OneDrive Raises the macOS Sync Limit to 1 Million Items
 
@@ -582,6 +638,12 @@ OneDrive will increase its supported sync limit on macOS from 300,000 to 1 milli
 The preview is available through the Insiders ring and requires devices to meet Microsoft’s hardware and configuration requirements. Devices that do not meet the requirements will continue to use the existing 300,000-item limit.
 
 **_Ref:_** [https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570448](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570448)
+
+### June 30, 2027 – Retirement of Microsoft To Do Apps
+
+Microsoft is retiring the Microsoft To Do apps across web, Windows, Mac, iOS, and Android on June 30, 2027. For work and school accounts, the updated My Tasks experience in Microsoft Planner will serve as the alternative. Existing To Do tasks and lists will not migrate automatically but will remain accessible through Planner until June 30, 2027. Personal account users will need to move to another task management app, as Planner is unavailable for personal accounts.
+
+**_Ref_**: [https://support.microsoft.com/en-au/planner/to-do-to-planner](https://support.microsoft.com/en-au/planner/to-do-to-planner)
 
 ### Q3 2027 (Attention Needed: 1)
 
@@ -593,7 +655,7 @@ Microsoft is retiring Remote Event Receivers (RERs) in SharePoint Online as part
 
 **_Ref:_** [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1411726](https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1411726)
 
-### Q4 2027 (Attention Needed: 2)
+### Q4 2027 (Attention Needed: 3)
 
 ### Oct 2027 – Removal of Passcode Option from Create Meeting API
 
@@ -608,6 +670,12 @@ To align with the updated passkey policy API schema that supports group-based pa
 **Solution:** Admins should update configurations, automations, and integrations to use the new schema.
 
 **_Ref_**: [https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1188230](https://admin.cloud.microsoft/?#/MessageCenter/:/messages/MC1188230)
+
+### Oct 15, 2027 - Retirement of Search-UnifiedAuditLog Cmdlet
+
+Microsoft is retiring the Search-UnifiedAuditLog PowerShell cmdlet on October 15, 2027. Organizations should migrate their existing audit log search scripts and workflows to the Microsoft Graph AuditLogQuery API. It offers improved scalability, reliability, and more granular workload-level permissions.
+
+**_Ref_**: [https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1505599](https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1505599)
 
 In conclusion, navigating the ever-evolving landscape of Microsoft 365 requires staying informed about the changes 🔍. By proactively adapting to these changes, you can optimize your Microsoft 365 experience, maximize productivity, and effectively plan for the future. 💪
 
